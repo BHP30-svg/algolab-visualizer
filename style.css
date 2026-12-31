@@ -1,0 +1,42 @@
+* {box-sizing:border-box}
+body {margin:auto;width:min(1060px,92%);background:#f4f6fb;color:#142346;font:16px/1.5 system-ui,sans-serif}
+header,.stats,section,.controls,aside {display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header {justify-content:space-between;padding:20px 0;border-bottom:1px solid #d6dcec}
+header strong {font-size:23px;letter-spacing:-1px}
+header span {background:#4035be;color:white;border-radius:9px;padding:1px 8px}
+small,footer,p {color:#53617d}
+header small,footer {letter-spacing:1px;font-size:12px;font-weight:600}
+h1 {font-size:clamp(28px,4vw,42px);letter-spacing:-1.5px;margin:22px 0 0}
+p {margin:0 0 20px}
+section {align-items:end;gap:10px}
+label {font-weight:600;font-size:14px}
+.grow {flex:1 1 300px;min-width:0}
+input,select,button {background:white;border:1px solid #bbc4df;border-radius:9px;height:43px;font:inherit;color:inherit;padding:0 12px}
+section input,section select {display:block;width:100%;margin-top:5px;font-size:16px;font-weight:400}
+#target {width:80px}
+button {cursor:pointer;font-size:14px;font-weight:600}
+button:hover {background:#e6eaff}
+button:disabled {opacity:.55;cursor:default}
+:focus-visible {outline:3px solid #ae4900;outline-offset:2px}
+article {margin:20px 0;background:white;border:1px solid #dae0ed;border-radius:20px;padding:22px;box-shadow:0 10px 30px #28397809}
+.stats {font-size:14px;font-variant-numeric:tabular-nums}
+.stats b {color:#4431b3}
+#position {margin-right:auto}
+#chart {display:flex;gap:2%;height:clamp(220px,32vh,340px);margin:16px 0;background:repeating-linear-gradient(to top,transparent 0 24.5%,#eff1fa 24.5% 25%)}
+#chart>div {flex:1;display:flex;flex-direction:column;justify-content:end;text-align:center;font-weight:650}
+#chart div div {background:linear-gradient(#7469f1,#453bc3);border-radius:7px 7px 0 0;margin:4px 0;min-height:3px}
+#chart .active div {background:#f59741;outline:2px solid #823600}
+#chart .active {text-decoration:underline}
+#message {background:#f2f3ff;padding:12px;border-radius:9px;color:#342c89;font-weight:550}
+#play {background:#4035be;color:white;min-width:103px}
+.controls label {margin-left:auto}
+aside {gap:8px 20px;font-size:15px}
+footer {padding:22px 0}
+@media(max-width:680px){
+  article {padding:12px}
+  #chart {gap:1%;font-size:13px}
+  .controls,.stats {gap:8px;font-size:13px}
+  section label {flex:auto}
+  .controls label {margin:0}
+  button {padding:0 9px}
+}
